@@ -1,0 +1,22 @@
+{
+  "name": "MGM2 VER 1.1.1",
+  "short_name": "MG UBON",
+  "description": "ระบบให้บริการของฝ่ายขาย/ศูนย์บริการ MG M2 Motorsport อุบลราชธานี",
+  "start_url": "./index.html", 
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon2.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./MG_profile.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg"
+    }
+  ]
+}
