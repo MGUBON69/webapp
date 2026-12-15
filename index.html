@@ -505,7 +505,7 @@
                     <div>
                         <span class="text-[10px] text-[#0b79d0] font-black tracking-widest block mb-0.5 uppercase">Customer Member</span>
                         <h3 id="client-name" class="text-lg font-bold text-slate-900">คุณลูกค้า</h3>
-                        <p class="text-xs text-slate-500 mt-1">ยินดีต้อนรับเข้าสู่แอปพลิเคชันค่ะ ✨</p>
+                        <p class="text-xs text-slate-500 mt-1">ยินดีต้อนรับเข้าสู่แอปพลิเคชันค่ะ</p>
                     </div>
                     <button type="button" onclick="openEditModal()" class="w-12 h-12 bg-white border border-slate-200 rounded-2xl flex items-center justify-center text-slate-600 shadow-sm cursor-pointer">
                         <i class="fa-solid fa-user-gear text-xl"></i>
@@ -933,7 +933,7 @@
 
                 await signInWithEmailAndPassword(auth, email, password);
                 await playSecureTransition('ยืนยันตัวตนสำเร็จ • กำลังปลดล็อกระบบ', 800);
-                showToast('เข้าสู่ระบบสำเร็จค่ะ ✨', 'success');
+                showToast('เข้าสู่ระบบสำเร็จค่ะ', 'success');
                 event.target.reset();
             } catch (error) {
                 console.error("Login Error:", error);
