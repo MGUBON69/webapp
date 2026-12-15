@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG M2 Motorsport - Ubonratchathani</title>
+
+    <!-- 🛡️ Security Meta Tags (Infrastructure Protection) -->
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://cdn.tailwindcss.com https://www.googletagmanager.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; frame-src https://mgubon69.github.io; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com;">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CHFVVKQ9SP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CHFVVKQ9SP');
+    </script>
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="MG UBON">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;900&display=swap');
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        /* ตกแต่ง Scrollbar */
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #0b79d0; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #0284c7; }
+
+        /* Evolution Motion System */
+        .page-view {
+            opacity: 0;
+            transform: translateY(14px) scale(.985);
+            transition: opacity .32s ease, transform .38s cubic-bezier(.2,.8,.2,1);
+            will-change: opacity, transform;
+        }
+        .page-view.page-active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        #page-promo { min-height: 0; }
+        #page-promo .min-h-\[620px\] { min-height: calc(100vh - 180px); }
+        #page-catalog { min-height: 0; }
+        #page-catalog .min-h-\[620px\] { min-height: calc(100vh - 180px); }
+
+        .page-view.page-exit {
+            opacity: 0 !important;
+            transform: translateX(-18px) scale(.985) !important;
+        }
+
+        @keyframes lockIn {
+            0% { opacity:0; transform:scale(.86) rotateX(12deg); }
+            65% { opacity:1; transform:scale(1.02) rotateX(0); }
+            100% { transform:scale(1); }
+        }
+
+        @keyframes shakeX {
+            0%,100%{transform:translateX(0)} 20%{transform:translateX(-8px)} 40%{transform:translateX(7px)} 60%{transform:translateX(-5px)} 80%{transform:translateX(4px)}
+        }
+        .auth-lock-enter { animation: lockIn .55s cubic-bezier(.2,.9,.2,1) both; }
+        .login-error-shake { animation: shakeX .42s ease; }
+        .secure-overlay {
+            position:fixed; inset:0; z-index:10000; display:flex; align-items:center; justify-content:center;
+            background:rgba(255,255,255,.92); backdrop-filter:blur(14px); pointer-events:none;
+            opacity:0; transition:opacity .25s ease;
+        }
+        .secure-overlay.show { opacity:1; }
+        .secure-overlay .secure-box {
+            width:min(88vw,330px); padding:28px 22px; text-align:center;
+            background:#ffffff; border:1px solid #e2e8f0; border-radius:24px;
+            box-shadow: 0 20px 40px -15px rgba(11,121,208,0.15);
+        }
+        .secure-ring {
+            width:72px;height:72px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+            border:2px solid #0b79d0; color:#0b79d0; background:#f0f9ff;
+        }
+        .secure-progress { height:3px; margin-top:16px; background:#e2e8f0; overflow:hidden; border-radius:99px; }
+        .secure-progress span { display:block;height:100%;width:0;background:#0b79d0; animation:progress 1.05s ease forwards; }
+        @keyframes progress { to { width:100%; } }
+        .nav-active { color:#0b79d0 !important; font-weight:700; transform:translateY(-2px) scale(1.06); }
+        .nav-active::after {
+            content:''; display:block; width:18px; height:3px; margin-top:2px; border-radius:99px;
+            background:#0b79d0; margin-x:auto;
+        }
+        .modal-animate { animation:lockIn .35s cubic-bezier(.2,.8,.2,1) both; }
+
+        /* Refined Theme System */
+        body { transition: background-color .35s ease, color .35s ease; }
+        #themeToggle {
+            position:absolute; left:12px; bottom:76px; z-index:80;
+            display:inline-flex; align-items:center; gap:7px; padding:8px 11px;
+            border-radius:999px; border:1px solid #cbd5e1; background:rgba(255,255,255,.94);
+            color:#334155; box-shadow:0 8px 24px rgba(15,23,42,.12); backdrop-filter:blur(10px);
+            font-size:10px; font-weight:700; cursor:pointer; transition:all .3s ease;
+        }
+        #themeToggle:hover { transform:translateY(-1px); }
+        #themeToggle .theme-toggle-icon { color:#0b79d0; }
+
+        /* Light mode */
+        body:not(.theme-dark) .bg-slate-100 { background-color:#f8fafc !important; }
+        body:not(.theme-dark) input,
+        body:not(.theme-dark) textarea,
+        body:not(.theme-dark) select { color:#0f172a; }
+        body:not(.theme-dark) button:focus-visible,
+        body:not(.theme-dark) a:focus-visible,
+        body:not(.theme-dark) input:focus-visible,
+        body:not(.theme-dark) textarea:focus-visible,
+        body:not(.theme-dark) select:focus-visible {
+            outline:2px solid rgba(11,121,208,.45); outline-offset:2px;
+        }
+
+        /* Dark mode */
+        body.theme-dark { background-color:#020617 !important; color:#e5e7eb !important; }
+        body.theme-dark #themeToggle {
+            background:rgba(15,23,42,.96); border-color:#334155; color:#e2e8f0;
+            box-shadow:0 10px 28px rgba(0,0,0,.35);
+        }
+        body.theme-dark #themeToggle .theme-toggle-icon { color:#38bdf8; }
+
+        /* Main shell / surfaces */
+        body.theme-dark .bg-white { background-color:#0f172a !important; }
+        body.theme-dark .bg-white\/95 { background-color:rgba(15,23,42,.96) !important; }
+        body.theme-dark .bg-slate-50 { background-color:#111827 !important; }
+        body.theme-dark .bg-slate-100 { background-color:#1e293b !important; }
+        body.theme-dark .from-slate-50 { --tw-gradient-from:#111827 var(--tw-gradient-from-position) !important; }
+        body.theme-dark .to-sky-50\/50 { --tw-gradient-to:rgba(15,23,42,.75) var(--tw-gradient-to-position) !important; }
+
+        /* Text */
+        body.theme-dark .text-slate-900 { color:#f8fafc !important; }
+        body.theme-dark .text-slate-800 { color:#e2e8f0 !important; }
+        body.theme-dark .text-slate-700 { color:#cbd5e1 !important; }
+        body.theme-dark .text-slate-600 { color:#b6c2d2 !important; }
+        body.theme-dark .text-slate-500 { color:#94a3b8 !important; }
+        body.theme-dark .text-slate-400 { color:#a8b5c7 !important; }
+
+        /* Borders / cards */
+        body.theme-dark .border-slate-100 { border-color:#1f2937 !important; }
+        body.theme-dark .border-slate-200 { border-color:#263244 !important; }
+        body.theme-dark .border-slate-300 { border-color:#475569 !important; }
+        body.theme-dark .border-slate-900 { border-color:#334155 !important; }
+        body.theme-dark .shadow-sm,
+        body.theme-dark .shadow-md,
+        body.theme-dark .shadow-lg,
+        body.theme-dark .shadow-xl,
+        body.theme-dark .shadow-2xl { box-shadow:0 12px 28px rgba(0,0,0,.28) !important; }
+
+        /* Form controls */
+        body.theme-dark input,
+        body.theme-dark textarea,
+        body.theme-dark select {
+            background-color:#111827 !important; border-color:#334155 !important; color:#f8fafc !important;
+        }
+        body.theme-dark input::placeholder,
+        body.theme-dark textarea::placeholder { color:#64748b !important; }
+        body.theme-dark input:focus,
+        body.theme-dark textarea:focus,
+        body.theme-dark select:focus {
+            border-color:#38bdf8 !important;
+            box-shadow:0 0 0 3px rgba(56,189,248,.14);
+        }
+
+        /* Accent buttons / status */
+        body.theme-dark .bg-\[\#0b79d0\] { background-color:#1689df !important; }
+        body.theme-dark .text-\[\#0b79d0\] { color:#38bdf8 !important; }
+        body.theme-dark .bg-sky-50 { background-color:rgba(14,116,144,.18) !important; }
+        body.theme-dark .border-sky-100,
+        body.theme-dark .border-sky-200 { border-color:rgba(56,189,248,.24) !important; }
+        body.theme-dark .bg-emerald-50 { background-color:rgba(6,95,70,.22) !important; }
+        body.theme-dark .bg-amber-50 { background-color:rgba(120,53,15,.20) !important; }
+        body.theme-dark .bg-red-50 { background-color:rgba(127,29,29,.22) !important; }
+
+        /* Navigation / overlays / toast */
+        body.theme-dark #appHeader,
+        body.theme-dark #bottomNav { background:rgba(15,23,42,.97) !important; border-color:#263244 !important; }
+        body.theme-dark .nav-active { color:#38bdf8 !important; }
+        body.theme-dark .secure-overlay { background:rgba(2,6,23,.90); }
+        body.theme-dark .secure-overlay .secure-box { background:#0f172a; border-color:#263244; }
+        body.theme-dark .secure-progress { background:#263244; }
+        body.theme-dark #customToast { background:#0f172a !important; border-color:#334155 !important; color:#f8fafc !important; }
+
+        /* Modal backdrop + button hover consistency */
+        body.theme-dark [id$="Modal"] > .bg-white { background-color:#0f172a !important; }
+        body.theme-dark button:hover:not(:disabled) { filter:brightness(1.06); }
+        @media (max-width: 640px) { #themeToggle { left: 10px; bottom: 78px; padding: 8px 10px; } }
+
+        /* ===== Insurance Hub (ฝังในแอป) ===== */
+        .ins-logo-wrapper { width:2.75rem; height:2.75rem; min-width:2.75rem; border-radius:.9rem; display:flex; align-items:center; justify-content:center; overflow:hidden; flex-shrink:0; }
+        .ins-logo-img { width:100%; height:100%; object-fit:contain; padding:.3rem; }
+        body.theme-dark .ins-logo-img.auto-invert { filter:brightness(0) invert(1); }
+        .ins-logo-fallback { width:100%; height:100%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:1.15rem; font-weight:800; }
+        .custom-scrollbar::-webkit-scrollbar { height:4px; }
+
+        /* สีเฉพาะหน้าประกัน ให้รองรับโหมดมืดของแอป */
+        body.theme-dark .bg-rose-50 { background-color:rgba(136,19,55,.22) !important; }
+        body.theme-dark .border-rose-100 { border-color:rgba(244,63,94,.25) !important; }
+        body.theme-dark .border-rose-300 { border-color:rgba(244,63,94,.45) !important; }
+        body.theme-dark .text-rose-600 { color:#fb7185 !important; }
+        body.theme-dark .text-rose-700 { color:#fda4af !important; }
+        body.theme-dark .bg-purple-50 { background-color:rgba(88,28,135,.25) !important; }
+        body.theme-dark .text-purple-600 { color:#c084fc !important; }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex justify-center items-center p-0 sm:p-4">
+
+    <!-- Secure transition overlay -->
+    <div id="secureOverlay" class="secure-overlay" aria-hidden="true">
+        <div class="secure-box">
+            <div class="secure-ring"><i id="secureIcon" class="fa-solid fa-fingerprint text-2xl"></i></div>
+            <div id="secureTitle" class="text-[#0b79d0] text-xs font-black tracking-[.22em] uppercase">SECURE ACCESS</div>
+            <div id="secureMessage" class="text-slate-900 font-bold text-base mt-2">กำลังตรวจสอบเซสชัน</div>
+            <div class="text-[10px] text-slate-500 mt-1">EVOLUTION • M2 MOTORSPORT</div>
+            <div class="secure-progress"><span></span></div>
+        </div>
+    </div>
+
+    <!-- Theme Switcher -->
+    <button type="button" id="themeToggle" onclick="toggleTheme()" aria-label="เปลี่ยนธีม">
+        <i id="themeToggleIcon" class="fa-solid fa-moon theme-toggle-icon"></i>
+        <span id="themeToggleText">โหมดมืด</span>
+    </button>
+
+    <!-- Main Container -->
+    <div class="w-full max-w-md h-screen sm:h-[840px] bg-white sm:rounded-3xl shadow-2xl shadow-blue-900/10 overflow-hidden flex flex-col relative border border-slate-200">
+
+        <!-- Header -->
+        <header id="appHeader" class="hidden bg-white border-b border-slate-200 px-5 py-3.5 flex justify-between items-center z-40 relative">
+            <div class="flex items-center gap-3 group cursor-pointer">
+                <div class="relative">
+                    <div class="relative w-9 h-9 bg-black border border-slate-900 rounded-xl flex items-center justify-center font-black text-xs tracking-tighter shadow-md">
+                        <span class="text-white">MG</span>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <div class="flex items-center gap-1.5">
+                        <h1 class="text-xs font-black text-slate-900 tracking-wider uppercase leading-none">M2 Motorsport</h1>
+                        <span class="text-[8px] font-mono font-bold text-[#0b79d0] bg-sky-50 border border-sky-200 px-1.5 py-0.5 rounded">Online</span>
+                    </div>
+                    <p class="text-[9px] text-slate-500 font-medium tracking-wide mt-1 flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 bg-[#0b79d0] rounded-full"></span> Ubon Ratchathani
+                    </p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-100 border border-slate-200 px-2.5 py-1 rounded-full shadow-inner">
+                <span class="w-1.5 h-1.5 bg-[#0b79d0] rounded-full animate-pulse"></span>
+                <span id="realtime-clock" class="text-[10px] font-mono text-slate-700 font-bold">00:00:00</span>
+            </div>
+        </header>
+
+        <!-- Modal: แก้ไขชื่อโปรไฟล์ -->
+        <div id="editNameModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex justify-center items-center p-4">
+            <div class="bg-white border border-slate-200 w-full max-w-xs rounded-2xl p-5 space-y-4 shadow-2xl">
+                <div class="text-center">
+                    <h3 class="text-sm font-bold text-slate-900">แก้ไขข้อมูลโปรไฟล์</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">เปลี่ยนชื่อที่ต้องการให้ระบบเรียกขานค่ะ</p>
+                </div>
+                <form onsubmit="saveNewName(event)" class="space-y-3">
+                    <input type="text" id="new-profile-name" required class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-3 py-2.5 text-slate-900 text-xs focus:outline-none">
+                    <div class="grid grid-cols-2 gap-2 pt-1">
+                        <button type="button" onclick="closeEditModal()" class="bg-slate-100 text-slate-600 font-medium py-2 rounded-xl text-xs cursor-pointer">ยกเลิก</button>
+                        <button type="submit" class="bg-[#0b79d0] text-white font-bold py-2 rounded-xl text-xs cursor-pointer shadow-md">บันทึก</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal: ข้อมูลรถยนต์ -->
+        <div id="carInfoModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex justify-center items-center p-4">
+            <div class="bg-white border border-slate-200 w-full max-w-sm rounded-2xl p-5 space-y-4 shadow-2xl">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                    <h3 class="text-sm font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-car text-[#0b79d0]"></i> ข้อมูลรถยนต์ของคุณ
+                    </h3>
+                    <button type="button" onclick="closeCarModal()" class="text-slate-400 hover:text-slate-700 text-xs cursor-pointer"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <form onsubmit="saveCarInfo(event)" class="space-y-3.5">
+                    <div class="space-y-1">
+                        <label class="text-[11px] text-slate-700 font-medium">ชื่อเจ้าของรถ</label>
+                        <input type="text" id="car-owner" required placeholder="เช่น นาย เออเบิล วิ่งไกล" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-3 py-2.5 text-slate-900 text-xs focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[11px] text-slate-700 font-medium">เลขทะเบียนรถ</label>
+                        <input type="text" id="car-plate" required placeholder="เช่น กข 1234 อุบลราชธานี" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-3 py-2.5 text-slate-900 text-xs focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[11px] text-slate-700 font-medium">เลขตัวถังรถ (VIN)</label>
+                        <input type="text" id="car-vin" placeholder="กรอกเลขตัวถัง 17 หลัก (ถ้ามี)" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-3 py-2.5 text-slate-900 text-xs focus:outline-none">
+                    </div>
+                    <button type="submit" class="w-full bg-[#0b79d0] text-white font-bold py-2.5 rounded-xl text-xs transition-all mt-2 cursor-pointer shadow-md">บันทึกข้อมูลลง Cloud</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal: ลืมรหัสผ่าน -->
+        <div id="forgotPasswordModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex justify-center items-center p-4">
+            <div class="bg-white border border-slate-200 w-full max-w-sm rounded-2xl p-5 space-y-3 shadow-2xl">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-2.5 mb-3">
+                    <h3 class="text-xs font-bold text-[#0b79d0] uppercase tracking-wider">ระบบกู้คืนรหัสผ่าน</h3>
+                    <button type="button" onclick="closeForgotPasswordModal()" class="text-slate-400 hover:text-slate-700 cursor-pointer text-sm"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <p class="text-[11px] text-slate-600">กรอกอีเมลที่ลงทะเบียนเพื่อรับลิงก์รีเซ็ตรหัสผ่านค่ะ</p>
+                <form onsubmit="processRequestPasswordReset(event)" class="space-y-3">
+                    <input type="email" id="forgot-email" required placeholder="ระบุอีเมลของคุณ" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-3 py-2.5 text-slate-900 text-xs focus:outline-none">
+                    <button type="submit" class="w-full bg-[#0b79d0] text-white font-bold py-2.5 rounded-xl text-xs cursor-pointer shadow-md">ส่งลิงก์รีเซ็ตรหัสผ่าน</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal: เงื่อนไขการใช้บริการ -->
+        <div id="tosModal" class="hidden fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-md flex justify-center items-center p-4">
+            <div class="bg-white border border-slate-200 w-full max-w-sm rounded-2xl p-5 flex flex-col max-h-[85vh] relative overflow-hidden shadow-2xl">
+                <div class="flex items-center gap-2.5 border-b border-slate-100 pb-3 mb-4">
+                    <div class="w-8 h-8 bg-black rounded-lg flex items-center justify-center text-white font-black text-xs">MG</div>
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-900 uppercase">เงื่อนไขการใช้บริการ</h3>
+                        <p class="text-[10px] text-[#0b79d0]">กรุณาอ่านและยอมรับก่อนเข้าใช้งานค่ะ</p>
+                    </div>
+                </div>
+                <div class="flex-1 overflow-y-auto pr-2 space-y-3 mb-4 text-xs text-slate-700 leading-relaxed custom-scrollbar">
+                    <p>ยินดีต้อนรับสู่แอปพลิเคชัน <strong>MG M2 Motorsport</strong> โปรดอ่านเงื่อนไขการใช้บริการ:</p>
+                    <div class="bg-slate-50 border border-slate-200 p-3 rounded-xl space-y-2">
+                        <p><span class="text-[#0b79d0] font-bold">1.</span> ผู้ใช้บริการต้องกรอกข้อมูลที่ถูกต้องในการติดต่อนัดหมาย</p>
+                        <p><span class="text-[#0b79d0] font-bold">2.</span> ห้ามโอนเงินผ่านบัญชีพนักงาน ให้ทำรายการผ่านบัญชีบริษัทเท่านั้น</p>
+                        <p><span class="text-[#0b79d0] font-bold">3.</span> บริษัทอาจมีการเปลี่ยนแปลงเงื่อนไขโดยไม่แจ้งให้ทราบล่วงหน้า</p>
+                    </div>
+                </div>
+                <div class="pt-2 border-t border-slate-100">
+                    <button type="button" id="acceptTosBtn" class="w-full bg-[#0b79d0] text-white font-bold py-3 rounded-xl text-xs cursor-pointer shadow-md">
+                        ยอมรับเงื่อนไขและไปหน้าแรก
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal: ยืนยันออกจากระบบ -->
+        <div id="logoutConfirmModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md flex justify-center items-center p-4">
+            <div class="bg-white border border-slate-200 w-full max-w-xs rounded-2xl p-6 space-y-5 shadow-2xl text-center">
+                <div class="w-12 h-12 bg-red-50 text-red-500 rounded-2xl flex items-center justify-center mx-auto">
+                    <i class="fa-solid fa-power-off text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-base font-bold text-slate-900">ต้องการออกจากระบบ?</h3>
+                    <p class="text-[11px] text-slate-500 mt-1">เซสชันความปลอดภัยของคุณจะถูกปิดลงค่ะ</p>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <button type="button" onclick="closeLogoutModal()" class="bg-slate-100 text-slate-700 py-2.5 rounded-xl text-xs cursor-pointer">ยกเลิก</button>
+                    <button type="button" onclick="confirmLogout()" class="bg-red-600 text-white font-bold py-2.5 rounded-xl text-xs cursor-pointer shadow-md">ออกจากระบบ</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Browser Install Modal -->
+        <div id="browserInstallModal" class="hidden fixed inset-0 z-[9999] bg-black/60 backdrop-blur-sm flex justify-center items-center p-5">
+            <div class="bg-white border border-slate-200 w-full max-w-sm rounded-2xl p-6 shadow-2xl text-center">
+                <div class="w-14 h-14 mx-auto mb-4 bg-sky-50 text-[#0b79d0] rounded-2xl flex items-center justify-center">
+                    <i class="fa-solid fa-mobile-screen-button text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">ติดตั้งแอปพลิเคชัน</h3>
+                <p class="text-xs text-slate-500 mt-2">เพิ่มแอปไว้บนหน้าจอ เพื่อเข้าใช้งานได้รวดเร็วขึ้น</p>
+                <div class="grid grid-cols-2 gap-3 mt-5">
+                    <button type="button" onclick="closeBrowserInstallModal()" class="bg-slate-100 text-slate-700 py-3 rounded-xl text-sm font-bold cursor-pointer">ไว้ก่อน</button>
+                    <button type="button" onclick="executePwaInstall()" class="bg-[#0b79d0] text-white py-3 rounded-xl text-sm font-bold cursor-pointer">ติดตั้ง</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PWA Banner -->
+        <div id="pwaAlertBanner" class="hidden bg-slate-50 border border-slate-200 p-3.5 mx-4 mt-3 rounded-xl flex items-center justify-between z-30 shadow-sm">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-mobile-screen-button text-[#0b79d0] text-base"></i>
+                <div>
+                    <span class="text-[11px] font-bold text-slate-900 block">ติดตั้งแอปพลิเคชัน</span>
+                    <span class="text-[9px] text-slate-500 block mt-0.5">เข้าใช้งานผ่านหน้าโฮมได้รวดเร็วทันใจค่ะ</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <button type="button" onclick="closePwaBanner()" class="text-[10px] text-slate-500 px-2 py-1 cursor-pointer">ไว้ก่อน</button>
+                <button type="button" onclick="executePwaInstall()" class="bg-[#0b79d0] text-white text-[10px] font-bold px-3 py-1.5 rounded-lg cursor-pointer">ติดตั้ง</button>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 flex flex-col overflow-y-auto pb-24">
+
+            <!-- หน้าสมัครสมาชิก -->
+            <div id="page-register" class="hidden flex-1 flex flex-col p-6 page-view">
+                <div class="text-center mt-4 mb-6">
+                    <div class="inline-block bg-black text-white font-black px-4 py-1.5 rounded-lg text-sm tracking-widest shadow-md mb-3">MG</div>
+                    <h2 class="text-2xl font-black text-slate-900">สร้างบัญชีใหม่</h2>
+                    <p class="text-xs text-[#0b79d0] font-semibold mt-1">กรอกข้อมูลเพื่อใช้งานระบบ Cloud ค่ะ</p>
+                </div>
+                <form class="space-y-4 flex-1 flex flex-col justify-center" onsubmit="processRegister(event)">
+                    <div class="space-y-1">
+                        <label class="text-xs text-slate-700 font-medium">ชื่อ-นามสกุล</label>
+                        <input type="text" id="reg-name" required placeholder="เช่น นาย เออเบิล วิ่งไกล" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs text-slate-700 font-medium">เบอร์โทรศัพท์</label>
+                        <input type="tel" id="reg-phone" required pattern="[0-9]{10}" placeholder="เช่น 0912345678" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs text-slate-700 font-medium">อีเมล</label>
+                        <input type="email" id="reg-email" required placeholder="เช่น mgubn@gmail.com" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs text-slate-700 font-medium">รหัสผ่าน</label>
+                        <div class="relative">
+                            <input type="password" id="reg-password" required minlength="6" placeholder="••••••••••••" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl pl-4 pr-12 py-3 text-slate-900 text-sm focus:outline-none">
+                            <button type="button" onclick="togglePasswordVisibility('reg-password', 'reg-eye-icon')" class="absolute inset-y-0 right-0 pr-4 text-slate-400 hover:text-[#0b79d0] cursor-pointer">
+                                <i id="reg-eye-icon" class="fa-solid fa-eye-slash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <button type="submit" id="btn-register-submit" class="w-full bg-[#0b79d0] text-white font-bold py-3.5 rounded-xl transition-all mt-4 cursor-pointer text-sm shadow-lg">สร้างบัญชีสมาชิก</button>
+                    <div class="text-center mt-4">
+                        <p class="text-xs text-slate-500">มีบัญชีผู้ใช้งานแล้ว?
+                            <button type="button" onclick="changeView('login')" class="text-[#0b79d0] font-bold underline ml-1 cursor-pointer">เข้าสู่ระบบที่นี่</button>
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- หน้าเข้าสู่ระบบ -->
+            <div id="page-login" class="hidden flex-1 flex flex-col p-6 page-view">
+                <div class="text-center mt-4 mb-6">
+                    <div class="inline-block bg-black text-white font-black px-4 py-1.5 rounded-lg text-sm tracking-widest shadow-md mb-3">MG</div>
+                    <h2 class="text-2xl font-black text-slate-900">เข้าสู่ระบบ</h2>
+                    <p class="text-xs text-[#0b79d0] font-semibold mt-1">ยินดีต้อนรับกลับเข้าสู่ระบบค่ะ</p>
+                </div>
+                <form class="space-y-4 flex-1 flex flex-col justify-center" onsubmit="processLogin(event)">
+                    <div class="space-y-1">
+                        <label class="text-xs text-slate-700 font-medium">อีเมลผู้ใช้งาน</label>
+                        <input type="email" id="login-email" required placeholder="เช่น mgubn@gmail.com" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl px-4 py-3 text-slate-900 text-sm focus:outline-none">
+                    </div>
+                    <div class="space-y-1">
+                        <div class="flex justify-between items-center">
+                            <label class="text-xs text-slate-700 font-medium">รหัสผ่าน</label>
+                            <button type="button" onclick="openForgotPasswordModal()" class="text-xs text-[#0b79d0] font-semibold cursor-pointer">ลืมรหัสผ่าน?</button>
+                        </div>
+                        <div class="relative">
+                            <input type="password" id="login-password" required placeholder="••••••••••••" class="w-full bg-slate-50 border border-slate-300 focus:border-[#0b79d0] rounded-xl pl-4 pr-12 py-3 text-slate-900 text-sm focus:outline-none">
+                            <button type="button" onclick="togglePasswordVisibility('login-password', 'login-eye-icon')" class="absolute inset-y-0 right-0 pr-4 text-slate-400 hover:text-[#0b79d0] cursor-pointer">
+                                <i id="login-eye-icon" class="fa-solid fa-eye-slash"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <button type="submit" id="btn-login-submit" class="w-full bg-[#0b79d0] text-white font-bold py-3.5 rounded-xl transition-all mt-4 cursor-pointer text-sm shadow-lg">เข้าสู่ระบบผู้ใช้งาน</button>
+                    <div class="text-center mt-4">
+                        <p class="text-xs text-slate-500">ยังไม่มีบัญชีสมาชิก?
+                            <button type="button" onclick="changeView('register')" class="text-[#0b79d0] font-bold underline ml-1 cursor-pointer">ลงทะเบียนใหม่ที่นี่</button>
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- หน้าแรกสำหรับผู้เยี่ยมชม -->
+            <div id="page-welcome" class="hidden flex-1 flex flex-col justify-center p-6 page-view">
+                <div class="text-center">
+                    <div class="w-24 h-24 mx-auto bg-black border-2 border-slate-900 rounded-3xl flex items-center justify-center shadow-xl mb-5">
+                        <span class="text-3xl text-white font-black">MG</span>
+                    </div>
+                    <div class="text-[10px] text-[#0b79d0] font-black tracking-[.35em] uppercase">MG UbonRatchathani</div>
+                    <h2 class="text-2xl font-black text-slate-900 mt-2">M2 MOTORSPORT</h2>
+                    <p class="text-xs text-slate-600 mt-2">ระบบบริการลูกค้าออนไลน์<br>092-558-8055</p>
+                </div>
+                <div class="space-y-3 mt-10">
+                    <button type="button" onclick="changeView('login')" class="w-full bg-[#0b79d0] text-white font-bold py-3.5 rounded-xl text-sm shadow-lg cursor-pointer">
+                        <i class="fa-solid fa-right-to-bracket mr-2"></i> เข้าสู่ระบบ
+                    </button>
+                    <button type="button" onclick="changeView('register')" class="w-full bg-slate-100 border border-slate-300 text-slate-800 font-bold py-3.5 rounded-xl text-sm cursor-pointer">
+                        <i class="fa-solid fa-user-plus mr-2 text-[#0b79d0]"></i> สมัครสมาชิก
+                    </button>
+                </div>
+                <div class="text-center mt-6">
+                    <button type="button" onclick="openTosModal()" class="text-[10px] text-[#0b79d0] font-semibold underline cursor-pointer">
+                        <i class="fa-solid fa-file-contract mr-1"></i> อ่านเงื่อนไขการใช้บริการ
+                    </button>
+                </div>
+            </div>
+
+            <!-- หน้าหลัก (Home) -->
+            <div id="page-home" class="hidden p-5 space-y-5 page-view">
+                <!-- Welcome Banner -->
+                <div class="bg-gradient-to-br from-slate-50 to-sky-50/50 border border-slate-200 p-5 rounded-2xl flex items-center justify-between shadow-sm">
+                    <div>
+                        <span class="text-[10px] text-[#0b79d0] font-black tracking-widest block mb-0.5 uppercase">Customer Member</span>
+                        <h3 id="client-name" class="text-lg font-bold text-slate-900">คุณลูกค้า</h3>
+                        <p class="text-xs text-slate-500 mt-1">ยินดีต้อนรับเข้าสู่แอปพลิเคชันค่ะ ✨</p>
+                    </div>
+                    <button type="button" onclick="openEditModal()" class="w-12 h-12 bg-white border border-slate-200 rounded-2xl flex items-center justify-center text-slate-600 shadow-sm cursor-pointer">
+                        <i class="fa-solid fa-user-gear text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- การ์ดแสดงข้อมูลรถยนต์ -->
+                <div id="car-display-card" class="bg-white border border-slate-200 p-5 rounded-2xl shadow-sm space-y-4">
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-8 h-8 bg-sky-50 border border-sky-100 text-[#0b79d0] rounded-xl flex items-center justify-center text-xs">
+                                <i class="fa-solid fa-car-rear"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-900 uppercase">ข้อมูลรถของคุณ</span>
+                        </div>
+                        <button type="button" onclick="openCarModal()" class="text-[11px] text-white font-bold flex items-center gap-1.5 cursor-pointer bg-[#0b79d0] px-3 py-1.5 rounded-xl shadow-sm">
+                            <i class="fa-solid fa-pen-to-square text-[10px]"></i> แก้ไขข้อมูล
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                            <span class="text-[9px] text-slate-500 block uppercase font-semibold">เจ้าของรถยนต์</span>
+                            <span id="display-car-owner" class="text-xs font-bold text-slate-900 block mt-1 truncate">ยังไม่ได้ระบุข้อมูล</span>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                            <span class="text-[9px] text-slate-500 block uppercase font-semibold">เลขทะเบียนรถ</span>
+                            <span id="display-car-plate" class="text-xs font-bold text-[#0b79d0] block mt-1 truncate">ยังไม่ได้ระบุข้อมูล</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-3 rounded-xl border border-slate-200 flex items-center justify-center gap-3">
+                        <span class="text-[9px] text-slate-500 uppercase font-semibold">เลขตัวถัง VIN:</span>
+                        <span id="display-car-vin" class="text-xs font-mono text-slate-700 font-bold bg-white px-2.5 py-0.5 rounded border border-slate-300">
+                            ยังไม่มีข้อมูลในระบบ
+                        </span>
+                    </div>
+                </div>
+
+                <!-- เมนูลัดบริการ -->
+                <div class="space-y-2.5">
+                    <h4 class="text-xs font-bold text-slate-600 uppercase flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 bg-[#0b79d0] rounded-full"></span> เมนูลัดบริการ
+                    </h4>
+                    <div class="grid grid-cols-2 gap-3">
+                        <a href="https://lin.ee/Ov20t55" target="_blank" class="bg-white border border-slate-200 p-4 rounded-xl text-left shadow-sm">
+                            <div class="w-9 h-9 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-3">
+                                <i class="fa-brands fa-line text-xl"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-900 block">จองคิวรับบริการ</span>
+                            <span class="text-[10px] text-slate-500 block mt-0.5">นัดหมายผ่าน LINE OA</span>
+                        </a>
+                        <button type="button" onclick="changeView('contact')" class="bg-white border border-slate-200 p-4 rounded-xl text-left shadow-sm cursor-pointer">
+                            <div class="w-9 h-9 bg-sky-50 text-[#0b79d0] rounded-lg flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-phone text-base"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-900 block">ติดต่อพนักงาน</span>
+                            <span class="text-[10px] text-slate-500 block mt-0.5">สายด่วนเจ้าหน้าที่</span>
+                        </button>
+                        <button type="button" onclick="changeView('location')" class="bg-white border border-slate-200 p-4 rounded-xl text-left shadow-sm cursor-pointer">
+                            <div class="w-9 h-9 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-map-location-dot text-base"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-900 block">ที่ตั้งบริษัท</span>
+                            <span class="text-[10px] text-slate-500 block mt-0.5">แผนที่และการนำทาง</span>
+                        </button>
+                        <button type="button" onclick="triggerLogout()" class="bg-white border border-slate-200 p-4 rounded-xl text-left shadow-sm cursor-pointer">
+                            <div class="w-9 h-9 bg-red-50 text-red-500 rounded-lg flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-power-off text-base"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-700 block">ออกจากระบบ</span>
+                            <span class="text-[10px] text-slate-500 block mt-0.5">ปิดเซสชันผู้ใช้งาน</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- หน้าติดต่อเจ้าหน้าที่ -->
+            <div id="page-contact" class="hidden p-5 space-y-4 page-view">
+                <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-[#0b79d0]"></i> ติดต่อเจ้าหน้าที่
+                </h3>
+                <div class="space-y-3">
+                    <a href="tel:1267" class="block bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-building-user"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-900 block">ช่วยเหลือฉุกเฉิน 24 ชั่วโมง</span>
+                                <span class="text-[10px] text-slate-500">โทร. 1267</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
+                    </a>
+                    <a href="tel:0930641144" class="block bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 bg-sky-50 text-[#0b79d0] rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-900 block">ติดต่อศูนย์บริการ</span>
+                                <span class="text-[10px] text-slate-500">โทร. 093-064-1144</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
+                    </a>
+                    <a href="tel:0925588055" class="block bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between shadow-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 bg-sky-50 text-[#0b79d0] rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-900 block">ติดต่อฝ่ายขาย</span>
+                                <span class="text-[10px] text-slate-500">โทร. 092-558-8055</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
+                    </a>
+
+                    <!-- ✅ ปุ่มติดต่อประกัน (เปิดหน้าในแอป) -->
+                    <button type="button" onclick="changeView('insurance')" class="w-full bg-white border border-slate-200 p-4 rounded-xl flex items-center justify-between shadow-sm hover:bg-slate-50 transition cursor-pointer text-left">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 bg-purple-50 text-purple-600 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-900 block">ติดต่อประกัน</span>
+                                <span class="text-[10px] text-slate-500">สอบถามข้อมูล / แจ้งเคลม</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- หน้าศูนย์รวมติดต่อประกัน (ฝังในแอป) -->
+            <div id="page-insurance" class="hidden p-5 space-y-4 page-view">
+                <!-- หัวข้อ + รายการโปรด + ปุ่มกลับ -->
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-purple-600"></i> ติดต่อประกัน
+                    </h3>
+                    <div class="flex items-center gap-2">
+                        <button type="button" id="ins-fav-toggle" onclick="insToggleFavoriteFilter()" class="relative p-2.5 rounded-xl border border-slate-200 bg-white text-slate-500 shadow-sm cursor-pointer transition-all" title="รายการโปรด">
+                            <i id="ins-fav-icon" class="fa-regular fa-bookmark"></i>
+                            <span id="ins-fav-badge" class="hidden absolute -top-1.5 -right-1.5 bg-rose-500 text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                        </button>
+                        <button type="button" onclick="changeView('contact')" class="p-2.5 rounded-xl border border-slate-200 bg-white text-slate-500 shadow-sm cursor-pointer" title="กลับหน้าติดต่อเจ้าหน้าที่">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- แบนเนอร์ฉุกเฉิน -->
+                <div class="bg-gradient-to-br from-red-500 via-rose-600 to-pink-600 rounded-2xl p-4 text-white shadow-md relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 opacity-10 text-7xl"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="relative z-10 space-y-1.5">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-[9px] font-medium">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            ฉุกเฉิน / แจ้งอุบัติเหตุตลอด 24 ชม.
+                        </span>
+                        <h4 class="text-base font-bold">เกิดเหตุฉุกเฉิน? ค้นหาเบอร์เคลมด่วน</h4>
+                        <p class="text-white/80 text-[10px] font-light">รวมเบอร์ติดต่อบริษัทประกันรถยนต์ชั้นนำ กดโทรออกได้ทันที</p>
+                    </div>
+                </div>
+
+                <!-- ช่องค้นหา -->
+                <div class="relative">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                    <input type="text" id="ins-search-input" oninput="insHandleSearch()" placeholder="ค้นหาบริษัทประกัน เช่น วิริยะ, กรุงเทพ, MSIG..."
+                        class="w-full pl-10 pr-9 py-3 bg-white border border-slate-200 rounded-xl shadow-sm focus:outline-none focus:border-[#0b79d0] text-xs transition-all">
+                    <button type="button" id="ins-clear-search" onclick="insClearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-slate-400 cursor-pointer">
+                        <i class="fa-solid fa-circle-xmark"></i>
+                    </button>
+                </div>
+
+                <!-- ฟิลเตอร์ -->
+                <div class="flex items-center gap-2 overflow-x-auto pb-1 text-[11px] custom-scrollbar">
+                    <button type="button" onclick="insSetFilter('all')" id="ins-filter-all" class="ins-filter-btn px-3.5 py-2 rounded-xl border border-[#0b79d0] bg-[#0b79d0] text-white font-bold whitespace-nowrap cursor-pointer transition-all">
+                        ทั้งหมด (<span id="ins-count-all">0</span>)
+                    </button>
+                    <button type="button" onclick="insSetFilter('emergency')" id="ins-filter-emergency" class="ins-filter-btn px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-600 whitespace-nowrap cursor-pointer transition-all">
+                        <i class="fa-solid fa-phone-volume text-rose-500 mr-1"></i>แจ้งอุบัติเหตุ 24h
+                    </button>
+                    <button type="button" onclick="insSetFilter('website')" id="ins-filter-website" class="ins-filter-btn px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-slate-600 whitespace-nowrap cursor-pointer transition-all">
+                        <i class="fa-solid fa-globe text-[#0b79d0] mr-1"></i>มีเว็บไซต์
+                    </button>
+                </div>
+
+                <!-- สถานะการกรอง -->
+                <div id="ins-filter-status" class="hidden flex items-center justify-between px-1 text-[10px] text-slate-500">
+                    <span>กรอง: <strong id="ins-filter-status-text" class="text-slate-800"></strong></span>
+                    <button type="button" onclick="insResetFilters()" class="text-[#0b79d0] font-bold cursor-pointer">ล้างการกรอง</button>
+                </div>
+
+                <!-- การ์ดบริษัทประกัน (สร้างด้วย JS) -->
+                <div id="ins-company-grid" class="grid grid-cols-1 gap-3"></div>
+
+                <!-- ไม่พบข้อมูล -->
+                <div id="ins-empty-state" class="hidden flex-col items-center justify-center py-10 text-center space-y-2">
+                    <div class="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center text-slate-400 text-xl">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h4 id="ins-empty-title" class="text-sm font-bold text-slate-700">ไม่พบข้อมูลบริษัทประกันภัย</h4>
+                    <p id="ins-empty-desc" class="text-[11px] text-slate-500 max-w-[220px]">ลองเปลี่ยนคำค้นหา หรือล้างตัวกรองเพื่อดูรายการทั้งหมด</p>
+                    <button type="button" onclick="insResetFilters()" class="mt-1 px-4 py-2 bg-[#0b79d0] text-white text-[11px] font-bold rounded-xl cursor-pointer">ล้างการค้นหา</button>
+                </div>
+
+                <p class="text-[9px] text-slate-400 text-center pt-1">ข้อมูลเบอร์ติดต่อเพื่อแจ้งอุบัติเหตุ / เคลมประกันภัยรถยนต์</p>
+            </div>
+
+            <!-- หน้าโปรโมชั่น -->
+            <div id="page-promo" class="hidden flex-1 min-h-0 flex flex-col page-view bg-slate-50">
+                <div class="flex items-center justify-between px-4 py-3 border-b border-slate-200 bg-white sticky top-0 z-10 shadow-sm">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#0b79d0] flex items-center justify-center">
+                            <i class="fa-solid fa-tags text-sm"></i>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900">โปรโมชั่น MG</h3>
+                    </div>
+                </div>
+                <div class="flex-1 min-h-0 bg-white">
+                    <iframe id="promoFrame" src="https://mgubon69.github.io/promotion-mg/" title="MG โปรโมชั่น" class="w-full h-full min-h-[620px] border-0" sandbox="allow-scripts allow-same-origin allow-popups" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- หน้าแคตตาล็อค -->
+            <div id="page-catalog" class="hidden flex-1 min-h-0 flex flex-col page-view bg-slate-50">
+                <div class="flex items-center justify-between px-4 py-3 border-b border-slate-200 bg-white sticky top-0 z-10 shadow-sm">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center">
+                            <i class="fa-solid fa-book-open text-sm"></i>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900">แคตตาล็อค MG</h3>
+                    </div>
+                </div>
+                <div class="flex-1 min-h-0 bg-white">
+                    <iframe id="catalogFrame" src="https://mgubon69.github.io/brochure-mg/" title="MG แคตตาล็อค" class="w-full h-full min-h-[620px] border-0" sandbox="allow-scripts allow-same-origin allow-popups" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- หน้าที่ตั้งบริษัท -->
+            <div id="page-location" class="hidden p-5 space-y-4 page-view">
+                <h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+                    <i class="fa-solid fa-map-location-dot text-amber-500"></i> ที่ตั้งบริษัท
+                </h3>
+                <div class="w-full h-48 bg-slate-50 border border-slate-200 rounded-2xl flex flex-col justify-center items-center text-center p-4 shadow-inner">
+                    <i class="fa-solid fa-location-crosshairs text-3xl text-red-600 mb-2 animate-bounce"></i>
+                    <span class="text-xs font-bold text-slate-900">MG Ubonratchathani (M2 Motorsport)</span>
+                    <span class="text-[10px] text-slate-500 mt-1">157/3 หมู่4 ตำบลหนองกินเพล อำเภอวารินชำราบ จังหวัดอุบลราชธานี</span>
+                </div>
+                <a href="https://goo.gl/maps/Bk3R44FyNjPPNwwE8" target="_blank" class="block w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl text-xs text-center shadow-sm transition-colors">
+                    <i class="fa-solid fa-route mr-1.5 text-white"></i> เปิดนำทางบน Google Maps
+                </a>
+            </div>
+
+        </main>
+
+        <!-- Bottom Navigation Bar -->
+        <nav id="bottomNav" class="hidden bg-white/95 backdrop-blur-md border-t border-slate-200 absolute bottom-0 left-0 right-0 z-40 flex justify-around items-center py-2.5 shadow-lg">
+            <button type="button" onclick="changeView('home')" id="btn-nav-home" class="flex flex-col items-center gap-1 text-slate-400 cursor-pointer w-16">
+                <i class="fa-solid fa-house-chimney text-base"></i>
+                <span class="text-[10px]">หน้าแรก</span>
+            </button>
+            <button type="button" onclick="changeView('promo')" id="btn-nav-promo" class="flex flex-col items-center gap-1 text-slate-400 cursor-pointer w-16">
+                <i class="fa-solid fa-tags text-base"></i>
+                <span class="text-[10px]">โปรโมชั่น</span>
+            </button>
+            <button type="button" onclick="changeView('catalog')" id="btn-nav-catalog" class="flex flex-col items-center gap-1 text-slate-400 cursor-pointer w-16">
+                <i class="fa-solid fa-book-open text-base"></i>
+                <span class="text-[10px]">แคตตาล็อค</span>
+            </button>
+        </nav>
+
+        <div id="customToast" class="hidden fixed bottom-24 left-1/2 -translate-x-1/2 bg-white border border-slate-300 text-slate-900 px-4 py-3 rounded-2xl flex items-center gap-3 z-50 shadow-2xl">
+            <div id="toastIcon"></div>
+            <p id="toastMessage" class="text-xs font-semibold"></p>
+        </div>
+
+    </div>
+
+    <!-- Firebase SDK Modules & Application Core Logic -->
+    <script type="module">
+        // 1. IMPORT FIREBASE LIBRARIES (V10 Modular)
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+        import {
+            getAuth,
+            createUserWithEmailAndPassword,
+            signInWithEmailAndPassword,
+            signOut,
+            onAuthStateChanged,
+            sendPasswordResetEmail
+        } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+        import {
+            getFirestore,
+            doc,
+            setDoc,
+            getDoc,
+            updateDoc
+        } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+        // 2. FIREBASE CONFIGURATION
+        const firebaseConfig = {
+            apiKey: "AIzaSyDVd147RGlcwWlBwlLZmo3KkLqS_kl14R4",
+            authDomain: "web-app-3ef8e.firebaseapp.com",
+            projectId: "web-app-3ef8e",
+            storageBucket: "web-app-3ef8e.firebasestorage.app",
+            messagingSenderId: "51437310705",
+            appId: "1:51437310705:web:29f14edddf6a2942798f50"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        // Application State Variables
+        let currentUser = null;
+        let deferredPrompt = null;
+        let activeView = null;
+
+        // PWA Install Prompt
+        window.addEventListener('beforeinstallprompt', (event) => {
+            event.preventDefault();
+            deferredPrompt = event;
+
+            setTimeout(() => {
+                window.openBrowserInstallModal?.();
+            }, 1500);
+        });
+
+        window.executePwaInstall = async function() {
+            if (!deferredPrompt) {
+                closeBrowserInstallModal();
+                document.getElementById('pwaAlertBanner')?.classList.remove('hidden');
+                return;
+            }
+
+            deferredPrompt.prompt();
+            await deferredPrompt.userChoice;
+            deferredPrompt = null;
+            closeBrowserInstallModal();
+            document.getElementById('pwaAlertBanner')?.classList.add('hidden');
+        };
+
+        window.addEventListener('appinstalled', () => {
+            deferredPrompt = null;
+            closeBrowserInstallModal();
+            document.getElementById('pwaAlertBanner')?.classList.add('hidden');
+        });
+
+        // 3. AUTH STATE OBSERVER (ระบบตรวจสอบสถานะอัตโนมัติ)
+        onAuthStateChanged(auth, async (user) => {
+            if (user) {
+                try {
+                    // ดึงข้อมูลผู้ใช้งานจาก Firestore บน Cloud
+                    const userDoc = await getDoc(doc(db, "users", user.uid));
+                    if (userDoc.exists()) {
+                        currentUser = { uid: user.uid, ...userDoc.data() };
+                        document.getElementById('client-name').innerText = currentUser.name || "คุณลูกค้า";
+                        renderCarData();
+                        checkAndShowView('home');
+                    }
+                } catch (error) {
+                    console.error("Firestore Error:", error);
+                    showToast("ไม่สามารถโหลดข้อมูลผู้ใช้ได้", "error");
+                }
+            } else {
+                currentUser = null;
+                checkAndShowView('welcome');
+            }
+        });
+
+        // 4. FIREBASE AUTHENTICATION FUNCTIONS
+        window.processRegister = async function(event) {
+            event.preventDefault();
+            const submitBtn = document.getElementById('btn-register-submit');
+
+            const name = document.getElementById('reg-name').value.trim();
+            const phone = document.getElementById('reg-phone').value.trim();
+            const email = document.getElementById('reg-email').value.trim().toLowerCase();
+            const password = document.getElementById('reg-password').value;
+
+            try {
+                submitBtn.disabled = true;
+                submitBtn.innerText = "กำลังสร้างบัญชีบน Cloud...";
+
+                // สร้างบัญชีผู้ใช้ใน Firebase Auth
+                const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+                const user = userCredential.user;
+
+                // บันทึกโปรไฟล์เริ่มต้นลง Cloud Firestore
+                await setDoc(doc(db, "users", user.uid), {
+                    name: name,
+                    phone: phone,
+                    email: email,
+                    carInfo: null,
+                    createdAt: new Date()
+                });
+
+                showToast('สมัครสมาชิกสำเร็จแล้วค่ะ 🎉', 'success');
+                event.target.reset();
+            } catch (error) {
+                console.error("Register Error:", error);
+                let msg = "เกิดข้อผิดพลาดในการลงทะเบียน";
+                if (error.code === 'auth/email-already-in-use') msg = "อีเมลนี้มีอยู่ในระบบแล้วค่ะ";
+                if (error.code === 'auth/weak-password') msg = "รหัสผ่านต้องมีความยาวอย่างน้อย 6 ตัวอักษร";
+                showToast(msg, 'error');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = "สร้างบัญชีสมาชิก";
+            }
+        };
+
+        window.processLogin = async function(event) {
+            event.preventDefault();
+            const email = document.getElementById('login-email').value.toLowerCase();
+            const password = document.getElementById('login-password').value;
+            const submitBtn = document.getElementById('btn-login-submit');
+
+            try {
+                submitBtn.disabled = true;
+                submitBtn.innerText = "กำลังเข้าสู่ระบบ...";
+
+                await signInWithEmailAndPassword(auth, email, password);
+                await playSecureTransition('ยืนยันตัวตนสำเร็จ • กำลังปลดล็อกระบบ', 800);
+                showToast('เข้าสู่ระบบสำเร็จค่ะ ✨', 'success');
+                event.target.reset();
+            } catch (error) {
+                console.error("Login Error:", error);
+                const loginCard = document.getElementById('page-login');
+                loginCard?.classList.remove('login-error-shake');
+                void loginCard?.offsetWidth;
+                loginCard?.classList.add('login-error-shake');
+                showToast('อีเมลหรือรหัสผ่านไม่ถูกต้องค่ะ ❌', 'error');
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = "เข้าสู่ระบบผู้ใช้งาน";
+            }
+        };
+
+        window.confirmLogout = async function() {
+            closeLogoutModal();
+            await playSecureTransition('กำลังล็อกระบบและปิดเซสชัน', 600);
+            await signOut(auth);
+            showToast('ออกจากระบบเรียบร้อยแล้วค่ะ', 'success');
+        };
+
+        window.processRequestPasswordReset = async function(event) {
+            event.preventDefault();
+            const email = document.getElementById('forgot-email').value.toLowerCase();
+
+            try {
+                await sendPasswordResetEmail(auth, email);
+                showToast('หากระบบพบอีเมลนี้ ลิงก์รีเซ็ตรหัสผ่านจะถูกส่งไปค่ะ 📧', 'success');
+                closeForgotPasswordModal();
+            } catch (error) {
+                console.error("Reset Error:", error);
+                showToast('หากระบบพบอีเมลนี้ ลิงก์รีเซ็ตรหัสผ่านจะถูกส่งไปค่ะ 📧', 'success');
+                closeForgotPasswordModal();
+            }
+        };
+
+        // 5. FIRESTORE PROFILE & CAR MANAGEMENT
+        window.saveNewName = async function(event) {
+            event.preventDefault();
+            const newName = document.getElementById('new-profile-name').value.trim();
+            const user = auth.currentUser;
+
+            if (user && newName) {
+                try {
+                    await updateDoc(doc(db, "users", user.uid), { name: newName });
+                    currentUser.name = newName;
+                    document.getElementById('client-name').innerText = newName;
+                    showToast('อัปเดตชื่อผู้ใช้งานเรียบร้อยค่ะ ✔️', 'success');
+                    closeEditModal();
+                } catch (error) {
+                    showToast('ไม่สามารถอัปเดตชื่อได้ค่ะ', 'error');
+                }
+            }
+        };
+
+        window.saveCarInfo = async function(event) {
+            event.preventDefault();
+            const owner = document.getElementById('car-owner').value.trim();
+            const plate = document.getElementById('car-plate').value.trim();
+            const vin = document.getElementById('car-vin').value.trim();
+
+            const user = auth.currentUser;
+            if (user) {
+                try {
+                    const carData = { owner, plate, vin };
+                    await updateDoc(doc(db, "users", user.uid), { carInfo: carData });
+
+                    currentUser.carInfo = carData;
+                    renderCarData();
+                    showToast('บันทึกข้อมูลรถยนต์ลง Cloud สำเร็จค่ะ 🚗', 'success');
+                    closeCarModal();
+                } catch (error) {
+                    console.error("Save Car Error:", error);
+                    showToast('อัปเดตข้อมูลรถยนต์ล้มเหลว', 'error');
+                }
+            }
+        };
+
+        function renderCarData() {
+            if (currentUser && currentUser.carInfo) {
+                document.getElementById('display-car-owner').innerText = currentUser.carInfo.owner || "ยังไม่ได้ระบุ";
+                document.getElementById('display-car-plate').innerText = currentUser.carInfo.plate || "ยังไม่ได้ระบุ";
+                document.getElementById('display-car-vin').innerText = currentUser.carInfo.vin || "ไม่ได้ระบุเลข VIN";
+            } else {
+                document.getElementById('display-car-owner').innerText = "ยังไม่ได้ระบุข้อมูล";
+                document.getElementById('display-car-plate').innerText = "ยังไม่ได้ระบุข้อมูล";
+                document.getElementById('display-car-vin').innerText = "ยังไม่มีข้อมูลในระบบ";
+            }
+        }
+
+        // 6. UI & ROUTING SYSTEM
+        window.changeView = function(viewId, options = {}) {
+            const pages = ['welcome', 'register', 'login', 'home', 'contact', 'location', 'promo', 'catalog', 'insurance'];
+            const targetPage = document.getElementById(`page-${viewId}`);
+            if (!targetPage) return;
+
+            pages.forEach(p => {
+                const el = document.getElementById(`page-${p}`);
+                if (el) el.classList.add('hidden');
+            });
+
+            targetPage.classList.remove('hidden');
+            if (viewId === 'login' || viewId === 'register') targetPage.classList.add('flex');
+
+            requestAnimationFrame(() => {
+                targetPage.classList.add('page-active');
+            });
+
+            activeView = viewId;
+            const header = document.getElementById('appHeader');
+            const bottomNav = document.getElementById('bottomNav');
+            const isAuth = viewId === 'login' || viewId === 'register';
+            const isPublicLanding = viewId === 'welcome';
+
+            header?.classList.toggle('hidden', isAuth || isPublicLanding);
+            bottomNav?.classList.toggle('hidden', isAuth || isPublicLanding);
+            if (!isAuth && !isPublicLanding) updateNavHighlights(viewId);
+        };
+
+        function updateNavHighlights(active) {
+            const navButtons = { home:'btn-nav-home', promo:'btn-nav-promo', catalog:'btn-nav-catalog' };
+            Object.entries(navButtons).forEach(([key, id]) => {
+                const btn = document.getElementById(id);
+                if (!btn) return;
+                btn.classList.toggle('nav-active', key === active);
+                btn.classList.toggle('text-slate-400', key !== active);
+            });
+        }
+
+        window.checkAndShowView = function(defaultView) {
+            changeView(defaultView);
+        };
+
+        // Modals & Helper Triggers
+        window.openEditModal = () => {
+            document.getElementById('editNameModal').classList.remove('hidden');
+            if (currentUser) document.getElementById('new-profile-name').value = currentUser.name || '';
+        };
+        window.closeEditModal = () => document.getElementById('editNameModal').classList.add('hidden');
+
+        window.openCarModal = () => {
+            document.getElementById('carInfoModal').classList.remove('hidden');
+            if (currentUser && currentUser.carInfo) {
+                document.getElementById('car-owner').value = currentUser.carInfo.owner || '';
+                document.getElementById('car-plate').value = currentUser.carInfo.plate || '';
+                document.getElementById('car-vin').value = currentUser.carInfo.vin || '';
+            }
+        };
+        window.closeCarModal = () => document.getElementById('carInfoModal').classList.add('hidden');
+
+        window.openForgotPasswordModal = () => document.getElementById('forgotPasswordModal').classList.remove('hidden');
+        window.closeForgotPasswordModal = () => document.getElementById('forgotPasswordModal').classList.add('hidden');
+
+        window.triggerLogout = () => document.getElementById('logoutConfirmModal').classList.remove('hidden');
+        window.closeLogoutModal = () => document.getElementById('logoutConfirmModal').classList.add('hidden');
+
+        window.openBrowserInstallModal = () => {
+            if (deferredPrompt) {
+                document.getElementById('browserInstallModal')?.classList.remove('hidden');
+            }
+        };
+        window.closeBrowserInstallModal = () => document.getElementById('browserInstallModal')?.classList.add('hidden');
+
+        window.closePwaBanner = () => document.getElementById('pwaAlertBanner')?.classList.add('hidden');
+
+        window.togglePasswordVisibility = (inputId, iconId) => {
+            const input = document.getElementById(inputId);
+            const icon = document.getElementById(iconId);
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.replace('fa-eye-slash', 'fa-eye');
+            } else {
+                input.type = 'password';
+                icon.classList.replace('fa-eye', 'fa-eye-slash');
+            }
+        };
+
+        window.showToast = function(message, type = 'success') {
+            const toastContainer = document.createElement('div');
+            toastContainer.className = "fixed inset-0 z-[9999] flex justify-center items-center p-4 pointer-events-none";
+            const bgColor = type === 'success' ? 'bg-white border-emerald-500 text-emerald-700' : 'bg-white border-red-500 text-red-600';
+
+            toastContainer.innerHTML = `
+                <div class="${bgColor} border px-6 py-3 rounded-2xl font-bold text-sm pointer-events-auto shadow-2xl">
+                    ${message}
+                </div>
+            `;
+            document.body.appendChild(toastContainer);
+            setTimeout(() => toastContainer.remove(), 2500);
+        };
+
+        function playSecureTransition(message = 'กำลังตรวจสอบเซสชัน', duration = 650) {
+            const overlay = document.getElementById('secureOverlay');
+            if (!overlay) return Promise.resolve();
+            document.getElementById('secureMessage').textContent = message;
+            overlay.classList.add('show');
+            return new Promise(resolve => setTimeout(() => {
+                overlay.classList.remove('show');
+                resolve();
+            }, duration));
+        }
+
+        // Theme Switcher Logic
+        window.toggleTheme = function() {
+            const isDark = document.body.classList.toggle('theme-dark');
+            localStorage.setItem('mg_theme', isDark ? 'dark' : 'light');
+            document.getElementById('themeToggleText').textContent = isDark ? 'โหมดสว่าง' : 'โหมดมืด';
+            document.getElementById('themeToggleIcon').className = isDark ? 'fa-solid fa-sun theme-toggle-icon' : 'fa-solid fa-moon theme-toggle-icon';
+        };
+
+        (function restoreTheme() {
+            if (localStorage.getItem('mg_theme') === 'dark') {
+                document.body.classList.add('theme-dark');
+                document.getElementById('themeToggleText').textContent = 'โหมดสว่าง';
+                document.getElementById('themeToggleIcon').className = 'fa-solid fa-sun theme-toggle-icon';
+            }
+        })();
+
+        // Realtime Clock
+        setInterval(() => {
+            const clockEl = document.getElementById('realtime-clock');
+            if (clockEl) clockEl.innerText = new Date().toLocaleTimeString('th-TH');
+        }, 1000);
+
+        // TOS System
+        document.addEventListener("DOMContentLoaded", () => {
+            const tosModal = document.getElementById("tosModal");
+            const acceptBtn = document.getElementById("acceptTosBtn");
+
+            window.openTosModal = () => tosModal?.classList.remove("hidden");
+
+            if (acceptBtn) {
+                acceptBtn.addEventListener("click", () => {
+                    localStorage.setItem("mg_tos_accepted", "true");
+                    tosModal.classList.add("hidden");
+                });
+            }
+        });
+    </script>
+
+    <!-- ============================================
+         🚀 SERVICE WORKER REGISTRATION (Offline Support)
+         ============================================ -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then((registration) => {
+                        console.log('✅ ServiceWorker registration successful with scope:', registration.scope);
+                    })
+                    .catch((error) => {
+                        console.log('❌ ServiceWorker registration failed:', error);
+                    });
+            });
+        }
+    </script>
+
+    <!-- ===== Insurance Hub : ฝังในแอป (ใช้ธีม/Toast ร่วมกับ MG) ===== -->
+    <script>
+        // ฐานข้อมูลบริษัทประกัน (แก้เบอร์/เพิ่มบริษัทได้ที่นี่)
+        // 💡 ใส่ URL โลโก้ใน field "logo" ได้ ถ้าว่าง "" จะ fallback เป็นตัวอักษรอัตโนมัติ
+        const insuranceCompanies = [
+            { id: "viriyah", name: "วิริยะประกันภัย", enName: "Viriyah Insurance", logo: "", autoInvert: false, hotline: "1557", callCenter: "02-239-1557", website: "https://www.viriyah.co.th", hasEmergency: true, color: "from-blue-600 to-indigo-700", badge: "อันดับ 1 ตลาดประกันภัย" },
+            { id: "bangkok", name: "กรุงเทพประกันภัย", enName: "Bangkok Insurance (BKI)", logo: "", autoInvert: false, hotline: "1620", callCenter: "02-285-8888", website: "https://www.bangkokinsurance.com", hasEmergency: true, color: "from-sky-500 to-blue-700", badge: "ความคุ้มครองมาตรฐาน" },
+            { id: "dhipaya", name: "ทิพยประกันภัย", enName: "Dhipaya Insurance", logo: "", autoInvert: false, hotline: "1736", callCenter: "02-239-2200", website: "https://www.dhipaya.co.th", hasEmergency: true, color: "from-cyan-600 to-blue-800", badge: "มั่นคง เชื่อถือได้" },
+            { id: "thanachart", name: "ธนชาตประกันภัย", enName: "Thanachart Insurance", logo: "", autoInvert: false, hotline: "02-662-8999", callCenter: "02-662-8999", website: "https://www.thanachartinsurance.co.th", hasEmergency: true, color: "from-orange-500 to-red-600", badge: "เด่นเรื่องประกันชั้น 1 & 2+" },
+            { id: "roojai", name: "รู้ใจประกันภัย", enName: "Roojai Insurance", logo: "", autoInvert: false, hotline: "02-582-8844", callCenter: "02-582-8888", website: "https://www.roojai.com", hasEmergency: true, color: "from-violet-600 to-purple-800", badge: "ประกันออนไลน์ เคลมไว" },
+            { id: "msig", name: "เอ็ม เอส ไอ จี ประกันภัย", enName: "MSIG Insurance", logo: "", autoInvert: false, hotline: "1259", callCenter: "0-2007-9000", website: "https://www.msig-thai.com", hasEmergency: true, color: "from-rose-600 to-red-700", badge: "มาตรฐานระดับสากล" },
+            { id: "muangthai", name: "เมืองไทยประกันภัย", enName: "Muang Thai Insurance", logo: "", autoInvert: false, hotline: "1484", callCenter: "02-665-4000", website: "https://www.muangthaiinsurance.com", hasEmergency: true, color: "from-fuchsia-600 to-pink-600", badge: "ยิ้มได้เมื่อภัยมา" },
+            { id: "tokiomarine", name: "โตเกียวมารีนประกันภัย", enName: "Tokio Marine Insurance", logo: "", autoInvert: false, hotline: "02-686-8616", callCenter: "02-686-8888", website: "https://www.tokiomarine.com/th", hasEmergency: true, color: "from-blue-500 to-cyan-600", badge: "มาตรฐานญี่ปุ่น" },
+            { id: "chubb", name: "ชับบ์สามัคคีประกันภัย", enName: "Chubb Samaggi Insurance", logo: "", autoInvert: false, hotline: "1758", callCenter: "02-611-4000", website: "https://www.chubb.com/th-th", hasEmergency: true, color: "from-slate-700 to-slate-900", badge: "เครือข่ายระดับโลก" },
+            { id: "mittare", name: "มิตรแท้ประกันภัย", enName: "Mittare Insurance", logo: "", autoInvert: false, hotline: "1741", callCenter: "02-640-7777", website: "https://www.mittare.com", hasEmergency: true, color: "from-amber-600 to-orange-700", badge: "จริงใจเปิดเผย" }
+        ];
+
+        let insFavorites = [];
+        try { insFavorites = JSON.parse(localStorage.getItem('mg_fav_insurance')) || []; } catch (e) { insFavorites = []; }
+        let insFilter = 'all';
+        let insQuery = '';
+
+        // ใช้ Toast ของแอป MG (มี fallback กันเหนียวกรณีโมดูลยังโหลดไม่เสร็จ)
+        function insToast(msg) { if (window.showToast) window.showToast(msg, 'success'); }
+
+        function insRenderLogo(item) {
+            if (item.logo && item.logo.trim() !== '') {
+                return `
+                    <div class="ins-logo-wrapper bg-white border border-slate-200">
+                        <img src="${item.logo}" alt="โลโก้ ${item.name}" class="ins-logo-img ${item.autoInvert ? 'auto-invert' : ''}"
+                             onerror="insLogoError(this, '${item.name.charAt(0)}', '${item.color}')">
+                    </div>`;
+            }
+            return `
+                <div class="ins-logo-wrapper">
+                    <div class="ins-logo-fallback bg-gradient-to-tr ${item.color} shadow-md">${item.name.charAt(0)}</div>
+                </div>`;
+        }
+
+        function insLogoError(img, ch, color) {
+            img.parentElement.innerHTML = `<div class="ins-logo-fallback bg-gradient-to-tr ${color}">${ch}</div>`;
+        }
+
+        function insToggleFavorite(id, event) {
+            event.stopPropagation();
+            const idx = insFavorites.indexOf(id);
+            if (idx > -1) { insFavorites.splice(idx, 1); insToast('ถอนออกจากรายการโปรดแล้ว'); }
+            else { insFavorites.push(id); insToast('บันทึกเป็นรายการโปรดแล้ว ⭐'); }
+            localStorage.setItem('mg_fav_insurance', JSON.stringify(insFavorites));
+            insUpdateBadges();
+            insRenderCards();
+        }
+
+        function insToggleFavoriteFilter() { insSetFilter(insFilter === 'favorites' ? 'all' : 'favorites'); }
+
+        function insSetFilter(type) {
+            insFilter = type;
+            document.querySelectorAll('.ins-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-[#0b79d0]', 'text-white', 'border-[#0b79d0]');
+                btn.classList.add('bg-white', 'text-slate-600', 'border-slate-200');
+            });
+            const favBtn = document.getElementById('ins-fav-toggle');
+            const favIcon = document.getElementById('ins-fav-icon');
+            if (type === 'favorites') {
+                favBtn.classList.add('bg-rose-50', 'border-rose-300', 'text-rose-600');
+                favIcon.className = 'fa-solid fa-bookmark text-rose-500';
+            } else {
+                favBtn.classList.remove('bg-rose-50', 'border-rose-300', 'text-rose-600');
+                favIcon.className = 'fa-regular fa-bookmark';
+                const activeBtn = document.getElementById(`ins-filter-${type}`);
+                if (activeBtn) {
+                    activeBtn.classList.remove('bg-white', 'text-slate-600', 'border-slate-200');
+                    activeBtn.classList.add('bg-[#0b79d0]', 'text-white', 'border-[#0b79d0]');
+                }
+            }
+            insUpdateFilterStatus();
+            insRenderCards();
+        }
+
+        function insHandleSearch() {
+            insQuery = document.getElementById('ins-search-input').value.trim().toLowerCase();
+            document.getElementById('ins-clear-search').classList.toggle('hidden', insQuery.length === 0);
+            insUpdateFilterStatus();
+            insRenderCards();
+        }
+
+        function insClearSearch() {
+            document.getElementById('ins-search-input').value = '';
+            insQuery = '';
+            document.getElementById('ins-clear-search').classList.add('hidden');
+            insUpdateFilterStatus();
+            insRenderCards();
+        }
+
+        function insResetFilters() { insClearSearch(); insSetFilter('all'); }
+
+        function insUpdateFilterStatus() {
+            const statusDiv = document.getElementById('ins-filter-status');
+            const statusText = document.getElementById('ins-filter-status-text');
+            const parts = [];
+            if (insQuery) parts.push(`"${insQuery}"`);
+            if (insFilter === 'emergency') parts.push('แจ้งอุบัติเหตุ 24h');
+            if (insFilter === 'website') parts.push('มีเว็บไซต์');
+            if (insFilter === 'favorites') parts.push('รายการโปรด');
+            if (parts.length) { statusText.textContent = parts.join(' + '); statusDiv.classList.remove('hidden'); }
+            else statusDiv.classList.add('hidden');
+        }
+
+        function insUpdateBadges() {
+            document.getElementById('ins-count-all').textContent = insuranceCompanies.length;
+            const badge = document.getElementById('ins-fav-badge');
+            badge.textContent = insFavorites.length;
+            badge.classList.toggle('hidden', insFavorites.length === 0);
+        }
+
+        function insRenderCards() {
+            const grid = document.getElementById('ins-company-grid');
+            const empty = document.getElementById('ins-empty-state');
+            const filtered = insuranceCompanies.filter(item => {
+                const matchSearch = item.name.toLowerCase().includes(insQuery) ||
+                                    item.enName.toLowerCase().includes(insQuery) ||
+                                    item.hotline.includes(insQuery);
+                let matchFilter = true;
+                if (insFilter === 'emergency') matchFilter = item.hasEmergency;
+                if (insFilter === 'website') matchFilter = !!item.website;
+                if (insFilter === 'favorites') matchFilter = insFavorites.includes(item.id);
+                return matchSearch && matchFilter;
+            });
+
+            if (!filtered.length) {
+                grid.innerHTML = '';
+                const t = document.getElementById('ins-empty-title');
+                const d = document.getElementById('ins-empty-desc');
+                if (insFilter === 'favorites' && !insQuery) {
+                    t.textContent = 'ยังไม่มีรายการโปรด';
+                    d.textContent = 'กดไอคอนบุ๊กมาร์กบนการ์ดบริษัท เพื่อบันทึกไว้ใช้ سریع ๆ ค่ะ';
+                } else {
+                    t.textContent = 'ไม่พบข้อมูลบริษัทประกันภัย';
+                    d.textContent = 'ลองเปลี่ยนคำค้นหา หรือล้างตัวกรองเพื่อดูรายการทั้งหมด';
+                }
+                empty.classList.remove('hidden'); empty.classList.add('flex');
+                return;
+            }
+            empty.classList.add('hidden'); empty.classList.remove('flex');
+
+            grid.innerHTML = filtered.map(item => {
+                const isFav = insFavorites.includes(item.id);
+                return `
+                <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                    <div class="p-4 pb-3 border-b border-slate-100 flex items-start justify-between gap-2">
+                        <div class="flex items-center gap-3 min-w-0">
+                            ${insRenderLogo(item)}
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-slate-900 text-sm truncate">${item.name}</h4>
+                                <p class="text-[10px] text-slate-400 truncate">${item.enName}</p>
+                            </div>
+                        </div>
+                        <button type="button" onclick="insToggleFavorite('${item.id}', event)" class="p-1.5 text-slate-400 hover:text-rose-500 cursor-pointer shrink-0" title="บันทึกรายการโปรด">
+                            <i class="${isFav ? 'fa-solid fa-bookmark text-rose-500' : 'fa-regular fa-bookmark'}"></i>
+                        </button>
+                    </div>
+                    <div class="p-4 pt-3 space-y-3">
+                        <div class="bg-rose-50 border border-rose-100 rounded-xl p-3 flex items-center justify-between gap-2">
+                            <div class="min-w-0">
+                                <span class="text-[9px] font-bold tracking-wide text-rose-600 uppercase block">แจ้งอุบัติเหตุ / เคลมด่วน 24 ชม.</span>
+                                <span class="text-lg font-black text-rose-700">${item.hotline}</span>
+                            </div>
+                            <div class="flex items-center gap-1.5 shrink-0">
+                                <button type="button" onclick="insCopy('${item.hotline}', 'เบอร์แจ้งอุบัติเหตุ ${item.name}')" class="p-2 rounded-lg bg-white text-slate-500 border border-slate-200 shadow-sm cursor-pointer" title="คัดลอกเบอร์">
+                                    <i class="fa-regular fa-copy text-xs"></i>
+                                </button>
+                                <a href="tel:${item.hotline}" class="px-3 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold text-[10px] flex items-center gap-1.5 shadow-md">
+                                    <i class="fa-solid fa-phone"></i> โทรออก
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between text-[10px] text-slate-600 pb-2 border-b border-dashed border-slate-100">
+                            <span class="flex items-center gap-1.5"><i class="fa-solid fa-headset text-slate-400"></i> Call Center</span>
+                            <span class="flex items-center gap-2">
+                                <span class="font-bold">${item.callCenter}</span>
+                                <button type="button" onclick="insCopy('${item.callCenter}', 'เบอร์ Call Center ${item.name}')" class="text-slate-400 cursor-pointer" title="คัดลอก">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </span>
+                        </div>
+                        ${item.website ? `
+                        <a href="${item.website}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-sky-50 border border-sky-100 text-[#0b79d0] text-[11px] font-bold">
+                            <i class="fa-solid fa-globe"></i> เว็บไซต์หลัก
+                        </a>` : `
+                        <span class="block text-center py-2 text-[10px] text-slate-400 italic">ไม่มีเว็บไซต์</span>`}
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        function insCopy(text, label) {
+            const done = () => insToast(`คัดลอก ${label} เรียบร้อยแล้วค่ะ 📋`);
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(done).catch(() => insLegacyCopy(text, done));
+            } else { insLegacyCopy(text, done); }
+        }
+
+        function insLegacyCopy(text, done) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+        }
+
+        document.addEventListener('DOMContentLoaded', () => { insUpdateBadges(); insRenderCards(); });
+    </script>
+</body>
+</html>
